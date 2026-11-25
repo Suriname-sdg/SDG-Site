@@ -26,10 +26,9 @@ country:
   name: Suriname
   adjective: Surinamese
 create_goals:
-  previous_next_links: true
+  previous_next_links: false
   goals: []
 create_indicators:
-  layout: indicator
   previous_next_links: true
 create_pages:
   - filename: ''
