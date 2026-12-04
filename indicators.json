@@ -859,7 +859,7 @@
           "description": "",
           "keywords": "",
           "href": "/SDG-Site/8-1-1/",
-          "status": "notstarted"
+          "status": "complete"
         },
         {
           "id": "8-2-1",
@@ -2140,22 +2140,6 @@
           "keywords": "",
           "href": "/SDG-Site/17-19-2/",
           "status": "notstarted"
-        }]
-    }
-  },
-  {
-    "goal": {
-      "id": "Indicator_2",
-      "title": "global_goals.Indicator_2-title",
-      "indicators": [
-        
-        {
-          "id": "Indicator_2-3-1",
-          "title": "global_indicators.Indicator_2-3-1-title",
-          "description": "",
-          "keywords": "",
-          "href": "/SDG-Site/Indicator_2-3-1/",
-          "status": "complete"
         }]
     }
   }]
